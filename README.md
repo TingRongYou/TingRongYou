@@ -2,7 +2,7 @@
 
 ### Software Engineer | Final-Year Software Engineering (Honours) Student @ TARUMT
 
-I'm interested in backend development and low-level programming. Currently working as an intern in a fintech company.
+I'm interested in backend development and low-level programming. Currently working as a software engineering intern in a fintech company.
 
 ---
 
