@@ -1,22 +1,18 @@
-# Hi there, I'm Ting Rong You! 👋
+# Hi there, I'm Ting Rong You! 
 
-### 🚀 Software Engineer | Final-Year Software Engineering (Honours) Student @ TARUMT
+### Software Engineer | Final-Year Software Engineering (Honours) Student @ TARUMT
 
-I'm highly passionate in developing new projects and exploring new technologies.
-
-## 🎯 Field of Interests
-* **Software Engineering**
-* **Cloud Computing**
-* **Software Testing & Quality Assurance(QA)**
-* **Image Processing**
+I'm interested in backend development and low-level programming. Currently working as an intern in a fintech company.
 
 ---
 
-## 🛠️ Technical Toolkit
+##  Technical Toolkit
 
-**Languages:** `Java` | `Python` | `C++` | `Kotlin` | `SQL` | `HTML, CSS, JS, PHP`
+**Languages:** `Java` | `Python` | `C++` | `TypeScript` | `SQL` | `HTML, CSS, JS, PHP`
 
-**Software & IDEs:** `Git` | `GitHub` | `Visual Studio Code` | `Visual Studio 2022` | `Android Studio` | `Netbeans` | `Intellij`
+**Frameworks & Tools:** `Spring Boot` | `Angular` | `BootStrap` | `Docker`
+
+**Software & IDEs:** `Git` | `GitHub` | `Visual Studio Code` | `Visual Studio 2022` | `Android Studio` | `Netbeans` | `Intellij` | `Vim` | `AWS Cloud`
 
 **QA & Testing Automation:** `Katalon Studio` 
 
@@ -24,10 +20,10 @@ I'm highly passionate in developing new projects and exploring new technologies.
 
 ---
 
-## 🎓 Academic Background
+## Academic Background
 
 **Bachelor's Degree in Software Engineering (Honours)** | *TARUMT*
-* **Current Grade:** 3.9123
+* **Current Grade:** 3.9146
 * **Core Programming Knowledge:** `Object-Oriented Programming (OOP)` | `Data Structures & Algorithms (DSA)` | `Database Management` | `Computer Organization and Architecture (COA)`.
 * **Core Software Engineering Knowledge:** `Linux OS & Server` | `Computer Networks` | `System Analysis and Design` | `Software Requirement Engineering` | `Software Design and Architecture` | `Software Testing` | `Software Quality and Measurement` | `Software Engineering Ethics and Professionalism` | `Software Project Management ` | `Software Maintenance` | `Software Security and Safety`.
 * **Specialized Studies:** `Cloud Computing` | `Human Computer Interaction (HCI)` | `Artificial Intelligence (AI)` | `Data Science` | `Internet Security` | `Image Processing`.
@@ -36,14 +32,7 @@ I'm highly passionate in developing new projects and exploring new technologies.
 * **Grade:** 3.9598
 * **Highlights:**  `Web Development` | `Emerging Trends in IT` | `Data Management`.
 
----
-
-## 🌱 Currently Exploring
-I am actively seeking **internship or junior-level opportunities** in Software Engineering where I can contribute to building high-quality, bulletproof software solutions. 
-
----
-
-## 💻 Projects
+## Projects
 -> [TARUMT Supervisor Selection and Allocation System](https://github.com/TingRongYou/FYPSupervisorSelectionAndAllocationSystem.git) - FYP project that solves manual supervisor selection issue.
 
 -> [Thermal Punch](https://github.com/TingRongYou/Y2S3ImageProcessing.git) - Fighting exergame utilizing webcam (Image Processing).
@@ -74,9 +63,8 @@ I am actively seeking **internship or junior-level opportunities** in Software E
 
 ---
 
-## 📫 How to Reach Me
+## How to Reach Me
 * **LinkedIn:** [https://linkedin.com/in/ting-rong-you-945aab3b6]
 * **Email:** [ryting999@gmail.com]
 
 ---
-> *"Striving for perfection in every line of code, every test case, and every user interaction."*
